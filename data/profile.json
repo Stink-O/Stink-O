@@ -1,8 +1,8 @@
 {
- "fetched": "2026-12-04",
+ "fetched": "2026-12-05",
  "followers": 45,
  "public_repos": 17,
- "stars": 599,
+ "stars": 601,
  "repos": {
   "2D-Swirling-Vortex-Portal-shader---Godot-project": {
    "stars": 0,
@@ -20,8 +20,8 @@
    "language": "Python"
   },
   "box3d-godot": {
-   "stars": 248,
-   "forks": 11,
+   "stars": 249,
+   "forks": 12,
    "language": "C"
   },
   "cc-caffeine": {
@@ -55,8 +55,8 @@
    "language": "Python"
   },
   "orbital-laser": {
-   "stars": 310,
-   "forks": 28,
+   "stars": 311,
+   "forks": 30,
    "language": "Rust"
   },
   "PathLab": {
