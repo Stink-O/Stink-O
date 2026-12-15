@@ -1,8 +1,8 @@
 {
- "fetched": "2026-12-13",
- "followers": 46,
+ "fetched": "2026-12-15",
+ "followers": 47,
  "public_repos": 17,
- "stars": 611,
+ "stars": 613,
  "repos": {
   "2D-Swirling-Vortex-Portal-shader---Godot-project": {
    "stars": 0,
@@ -20,7 +20,7 @@
    "language": "Python"
   },
   "box3d-godot": {
-   "stars": 253,
+   "stars": 254,
    "forks": 11,
    "language": "C"
   },
@@ -70,7 +70,7 @@
    "language": "QML"
   },
   "Portal2-rust-engine": {
-   "stars": 10,
+   "stars": 11,
    "forks": 1,
    "language": "Rust"
   },
