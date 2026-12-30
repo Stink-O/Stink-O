@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-29",
+ "fetched": "2026-12-30",
  "followers": 49,
  "public_repos": 17,
  "stars": 639,
@@ -20,7 +20,7 @@
    "language": "Python"
   },
   "box3d-godot": {
-   "stars": 258,
+   "stars": 259,
    "forks": 11,
    "language": "C"
   },
@@ -55,7 +55,7 @@
    "language": "Python"
   },
   "orbital-laser": {
-   "stars": 339,
+   "stars": 338,
    "forks": 34,
    "language": "GLSL"
   },
